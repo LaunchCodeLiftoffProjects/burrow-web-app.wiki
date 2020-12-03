@@ -6,4 +6,6 @@ https://drive.google.com/file/d/1NwgxG4DYuWz8_KpUc3R0n6A8tOYsIn1z/view?usp=shari
 
 In MySQL Workbench, create a new schema called "burrow".
 
-Under Administration, create a new user with the username "burrow" and the password "burrow". Add Schema privileges for "burrow" using the select all feature.
+Under Administration, create a new user with the username "burrow" and the password "burrow". 
+
+Add Schema privileges for "burrow" using the select all feature.
